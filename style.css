@@ -1,0 +1,241 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.nav {
+    background-color: black;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    
+}
+
+.nav-title{
+    color: white;
+    font-size: 35px;
+    position: relative;
+    right: 150px;
+}
+
+.nav-links {
+    font-size: 25px ;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none; 
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: darkgray;
+    position: relative;
+    right: 140px;
+}
+
+.nav-links a.active {
+    color: white;
+}
+
+.btn {
+    color: white;
+    font-size: 25px;
+    width: 150px;
+    height: 50px;
+    background-color: #169db2;
+    border: 3px solid black;
+}
+
+
+
+.card {
+    width: 500px;
+    height: auto;
+    border: 3px solid gray;
+}
+
+.color {
+    width: 100%;
+    height: 100px;
+    background-color: #17a2b8;
+    margin: 0 0 50px 0;
+}
+
+.map {
+    display: flex;
+    align-items: center;
+    margin: 0 20px;
+}
+
+.edit {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin:  10px 20px;
+}
+.profile{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 40px 30px;
+
+}
+
+h1 {
+    padding-left: 20px;
+    margin: 10px 0 5px 0;
+}
+
+p {
+    padding-left: 20px;
+    margin: 5px 0;
+    font-size: 20px;
+}
+
+.name {
+    padding: 5px;
+}
+
+.Requests {
+    display: flex;
+    width: 300px;
+    height: 200px;
+    border: 3px solid gray;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.two {
+    display: flex;
+    align-items: center;
+    background-color:#333333;
+    width: 100%;
+    height: 50px;
+    padding: 5px;
+}
+.two p {
+    color: white;
+    font-size: 25px;
+}
+
+.two img {
+    background-color: #cbcbcb;
+    padding: 10px;
+    width: 15px;
+    height: 15px;
+}
+
+.Requests1 , .Requests2 {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding: 10px;
+    margin: 5px;
+}
+
+.Requests1 p, .Requests2 p{
+    flex: 2;
+    margin: 0;
+    position: relative;
+    right: 8px;
+}
+
+
+.Connection {
+    display: flex;
+    width: 300px;
+    height: auto;
+    border: 3px solid gray;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.five{
+    display: flex;
+    align-items: center;
+    background-color:#333333;
+    width: 100%;
+    height: 50px;
+    padding: 5px;
+}
+.five img {
+    background-color: #cbcbcb;
+    padding: 2px;
+}
+
+.five p {
+    color: white;
+    font-size: 30px;
+}
+.names {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.Requests3 , .Requests4 , .Requests5 ,.Requests6 {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding: 5px;
+    margin: 5px;
+}
+.link {
+    border: 3px solid gray;
+    display: flex;
+    width: 100%;
+    height: 50px;
+    padding: 5px 10px;
+    align-items: center;
+}
+
+.Education {
+    width: 500px;
+    height: 300px;
+    border: 3px solid gray;
+}
+
+.nameed {
+    background-color:#333333;
+    width: 100%;
+    height: 50px;
+}
+.nameed p {
+    font-size: 30px;
+    color: white;
+    margin: 0px 15px;
+    padding: 5px;
+}
+
+img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.main {
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 50px;
+}
+
+.right-column, .left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.right-column {
+    width: 500px;
+}
+
+.left-column {
+    width: 500px;
+}
